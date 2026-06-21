@@ -109,7 +109,7 @@
   },
   "shaker proteico 123kcal": {
     "kcal": 123,
-    "samples": 8,
+    "samples": 9,
     "confidence": "alta",
     "source": "historical"
   },
@@ -301,7 +301,7 @@
   },
   "yogurt proteico con granola 160kcal": {
     "kcal": 160,
-    "samples": 6,
+    "samples": 7,
     "confidence": "alta",
     "source": "historical"
   },
@@ -613,7 +613,7 @@
   },
   "barretta proteica 170kcal": {
     "kcal": 170,
-    "samples": 5,
+    "samples": 6,
     "confidence": "alta",
     "source": "historical"
   },
@@ -636,9 +636,9 @@
     "source": "historical"
   },
   "4 fette biscottate con nutella": {
-    "kcal": 363,
-    "samples": 4,
-    "confidence": "bassa",
+    "kcal": 338,
+    "samples": 5,
+    "confidence": "media",
     "source": "historical"
   },
   "2 ciambelline al vino": {
@@ -648,9 +648,9 @@
     "source": "historical"
   },
   "cappuccino": {
-    "kcal": 105,
-    "samples": 4,
-    "confidence": "bassa",
+    "kcal": 108,
+    "samples": 5,
+    "confidence": "media",
     "source": "derived"
   },
   "fanta": {
@@ -672,9 +672,9 @@
     "source": "derived"
   },
   "insalata": {
-    "kcal": 20,
-    "samples": 4,
-    "confidence": "bassa",
+    "kcal": 19,
+    "samples": 5,
+    "confidence": "media",
     "source": "derived"
   },
   "una patata media": {
@@ -732,8 +732,8 @@
     "source": "derived"
   },
   "2 biscotti": {
-    "kcal": 95,
-    "samples": 2,
+    "kcal": 93,
+    "samples": 3,
     "confidence": "bassa",
     "source": "derived"
   },
@@ -756,8 +756,8 @@
     "source": "derived"
   },
   "6 biscotti": {
-    "kcal": 285,
-    "samples": 2,
+    "kcal": 280,
+    "samples": 3,
     "confidence": "bassa",
     "source": "derived"
   },
@@ -943,8 +943,8 @@
   },
   "pane integrale 30g": {
     "kcal": 74,
-    "samples": 4,
-    "confidence": "bassa",
+    "samples": 5,
+    "confidence": "media",
     "source": "derived"
   },
   "20g pane integrale con 10g di lombo": {
@@ -1128,7 +1128,7 @@
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "pane 40g": {
     "kcal": 108,
@@ -1152,11 +1152,11 @@
     "samples": 1
   },
   "pane 70g": {
-    "kcal": 188,
+    "kcal": 187,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 3
+    "samples": 4
   },
   "pane 80g": {
     "kcal": 216,
@@ -1205,7 +1205,7 @@
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 3
+    "samples": 4
   },
   "pane integrale 45g": {
     "kcal": 112,
@@ -1222,11 +1222,11 @@
     "samples": 1
   },
   "pane integrale 60g": {
-    "kcal": 148,
-    "confidence": "bassa",
+    "kcal": 147,
+    "confidence": "media",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 4
+    "samples": 5
   },
   "pane integrale 70g": {
     "kcal": 175,
@@ -1240,7 +1240,7 @@
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 3
+    "samples": 4
   },
   "pane integrale 90g": {
     "kcal": 225,
@@ -1250,11 +1250,11 @@
     "samples": 1
   },
   "pane integrale 100g": {
-    "kcal": 250,
+    "kcal": 248,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "pane integrale 180g": {
     "kcal": 450,
@@ -1341,11 +1341,11 @@
     "samples": 1
   },
   "pasta 70g": {
-    "kcal": 248,
-    "confidence": "bassa",
+    "kcal": 247,
+    "confidence": "media",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 4
+    "samples": 5
   },
   "pasta 75g": {
     "kcal": 270,
@@ -1355,11 +1355,11 @@
     "samples": 1
   },
   "pasta 80g": {
-    "kcal": 284,
+    "kcal": 283,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "pasta 85g": {
     "kcal": 306,
@@ -1369,11 +1369,11 @@
     "samples": 1
   },
   "pasta 90g": {
-    "kcal": 324,
+    "kcal": 320,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "pasta 100g": {
     "kcal": 360,
@@ -1597,7 +1597,7 @@
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "parmigiano 25g": {
     "kcal": 100,
@@ -1873,11 +1873,11 @@
     "samples": 1
   },
   "lonza 10g": {
-    "kcal": 13,
+    "kcal": 20,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "lonza 15g": {
     "kcal": 20,
@@ -1964,11 +1964,11 @@
     "samples": 1
   },
   "hamburger 180g": {
-    "kcal": 450,
+    "kcal": 448,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 3
+    "samples": 4
   },
   "hamburger 190g": {
     "kcal": 475,
@@ -2108,7 +2108,7 @@
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "salmone affumicato 75g": {
     "kcal": 135,
@@ -2132,11 +2132,11 @@
     "samples": 1
   },
   "tonno 80g": {
-    "kcal": 96,
+    "kcal": 123,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "tonno 140g": {
     "kcal": 168,
@@ -2297,7 +2297,7 @@
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "birra 0.3l": {
     "kcal": 129,
@@ -2363,11 +2363,11 @@
     "samples": 1
   },
   "1 banana": {
-    "kcal": 98,
+    "kcal": 97,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "mezza banana": {
     "kcal": 55,
@@ -2378,17 +2378,17 @@
   },
   "1 mela": {
     "kcal": 82,
-    "confidence": "bassa",
+    "confidence": "media",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 4
+    "samples": 5
   },
   "1 pera": {
-    "kcal": 90,
+    "kcal": 80,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "2 piccole pere": {
     "kcal": 120,
@@ -2461,11 +2461,11 @@
     "samples": 1
   },
   "1 biscotto": {
-    "kcal": 43,
+    "kcal": 44,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "10 biscotti": {
     "kcal": 450,
@@ -2573,11 +2573,11 @@
     "samples": 1
   },
   "1 cucchiaino di nutella": {
-    "kcal": 63,
+    "kcal": 54,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 3
+    "samples": 4
   },
   "2 cucchiaini di nutella": {
     "kcal": 110,
@@ -2615,11 +2615,11 @@
     "samples": 1
   },
   "1 fetta di ciambellone": {
-    "kcal": 270,
+    "kcal": 273,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "1 fetta di colomba": {
     "kcal": 360,
@@ -2629,11 +2629,11 @@
     "samples": 1
   },
   "1 fetta di crostata": {
-    "kcal": 365,
+    "kcal": 347,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "1 fetta di crostata al cioccolato": {
     "kcal": 400,
@@ -2853,11 +2853,11 @@
     "samples": 1
   },
   "5 fragole": {
-    "kcal": 25,
+    "kcal": 23,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "6 fragole": {
     "kcal": 35,
@@ -2867,25 +2867,25 @@
     "samples": 1
   },
   "5 fragole con zucchero": {
-    "kcal": 58,
+    "kcal": 54,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "zucchine": {
-    "kcal": 30,
-    "confidence": "bassa",
+    "kcal": 31,
+    "confidence": "media",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 4
+    "samples": 5
   },
   "pomodori": {
-    "kcal": 29,
-    "confidence": "bassa",
+    "kcal": 27,
+    "confidence": "media",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 4
+    "samples": 5
   },
   "pomodorini": {
     "kcal": 25,
@@ -2944,11 +2944,11 @@
     "samples": 2
   },
   "carote": {
-    "kcal": 40,
+    "kcal": 37,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "peperoni": {
     "kcal": 40,
@@ -3161,11 +3161,11 @@
     "samples": 1
   },
   "5 noci": {
-    "kcal": 147,
+    "kcal": 150,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 3
+    "samples": 4
   },
   "hamburger panato di pollo 280kcal": {
     "kcal": 280,
@@ -3231,11 +3231,11 @@
     "samples": 1
   },
   "2 fette di salame": {
-    "kcal": 120,
+    "kcal": 87,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "ketchup": {
     "kcal": 20,
@@ -3280,11 +3280,11 @@
     "samples": 1
   },
   "3 fette di salame": {
-    "kcal": 180,
+    "kcal": 130,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "5 confetti con mandorla": {
     "kcal": 125,
@@ -3343,11 +3343,11 @@
     "samples": 1
   },
   "frullato di banana": {
-    "kcal": 150,
+    "kcal": 170,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "shacker proteico 40kcal": {
     "kcal": 40,
@@ -3371,11 +3371,11 @@
     "samples": 1
   },
   "pizza rossa 80g": {
-    "kcal": 200,
+    "kcal": 195,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "una fetta di salame": {
     "kcal": 60,
@@ -3609,18 +3609,18 @@
     "samples": 2
   },
   "cornetto con marmellata": {
-    "kcal": 300,
-    "confidence": "bassa",
-    "source": "derived",
-    "origin": "historical_singleton_extraction",
-    "samples": 1
-  },
-  "crema di caffè": {
-    "kcal": 150,
+    "kcal": 295,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
     "samples": 2
+  },
+  "crema di caffè": {
+    "kcal": 147,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 3
   },
   "toast con 1 fetta di crudo": {
     "kcal": 220,
@@ -3641,7 +3641,7 @@
     "confidence": "alta",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 2
+    "samples": 3
   },
   "0.5 toast con 2 fette di crudo": {
     "kcal": 130,
@@ -3655,14 +3655,14 @@
     "confidence": "alta",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "toast con 2 fette di crudo": {
-    "kcal": 250,
+    "kcal": 270,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "2 gamberi": {
     "kcal": 30,
@@ -3721,11 +3721,11 @@
     "samples": 1
   },
   "antipasto fritto": {
-    "kcal": 400,
+    "kcal": 425,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "1 pizza margherita": {
     "kcal": 800,
@@ -3858,14 +3858,14 @@
     "confidence": "alta",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "cetriolo": {
-    "kcal": 15,
+    "kcal": 14,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "carota": {
     "kcal": 25,
@@ -3900,7 +3900,7 @@
     "confidence": "alta",
     "source": "derived",
     "origin": "historical_singleton_extraction",
-    "samples": 1
+    "samples": 2
   },
   "salsicce di tacchino 150g": {
     "kcal": 225,
@@ -3911,6 +3911,244 @@
   },
   "10 noci": {
     "kcal": 260,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "spinaci 250g": {
+    "kcal": 65,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "sottiletta": {
+    "kcal": 60,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "pizza al taglio (6 pezzi)": {
+    "kcal": 1200,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "1 crocchetta di patate": {
+    "kcal": 85,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "1 cono gelato": {
+    "kcal": 220,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "focaccia con crudo, mozzarella, pomodoro e pesto": {
+    "kcal": 650,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "pasticciotto alla crema": {
+    "kcal": 360,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "caffè leccese (caffè con latte di mandorla)": {
+    "kcal": 75,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "piadina con tonno 70g, pomodoro, cipolla ed insalata": {
+    "kcal": 460,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "piadina": {
+    "kcal": 320,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "lonza 50g": {
+    "kcal": 135,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "crostini proteici 140kcal": {
+    "kcal": 140,
+    "confidence": "alta",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "hamburger panato di pesce": {
+    "kcal": 210,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "sprite 0.2l": {
+    "kcal": 80,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "melone 50g": {
+    "kcal": 17,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "caffè leccese": {
+    "kcal": 75,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "bietoline 250g": {
+    "kcal": 50,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "funghi 100g": {
+    "kcal": 25,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "biscotti granturchese 300kcal": {
+    "kcal": 300,
+    "confidence": "alta",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "cavolfiore 150g": {
+    "kcal": 38,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "pasta filo 80g": {
+    "kcal": 230,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "1 coppa di gelato media": {
+    "kcal": 320,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "mozzarella 125g": {
+    "kcal": 315,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "broccoli 80g": {
+    "kcal": 28,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "yogurt proteico 0 grassi 85kcal": {
+    "kcal": 85,
+    "confidence": "alta",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "granola 20g": {
+    "kcal": 90,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "alghe panate al forno 40g": {
+    "kcal": 95,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "ragù": {
+    "kcal": 130,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "1 piccolo gelato": {
+    "kcal": 130,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "granola": {
+    "kcal": 180,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "2 pere": {
+    "kcal": 140,
+    "confidence": "bassa",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "barretta proteica 200kcal": {
+    "kcal": 200,
+    "confidence": "alta",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "granola fitness 182kcal": {
+    "kcal": 182,
+    "confidence": "alta",
+    "source": "derived",
+    "origin": "historical_singleton_extraction",
+    "samples": 1
+  },
+  "1 pizza caprese": {
+    "kcal": 780,
     "confidence": "bassa",
     "source": "derived",
     "origin": "historical_singleton_extraction",
